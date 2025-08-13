@@ -1,0 +1,8 @@
+/* CASCADING STYLE SHEET */
+
+/* universal,tag,child,class,id,psuedo,child & parent selectors */
+
+h1{
+    color: fuchsia;
+    background-color: dimgrey;
+}
